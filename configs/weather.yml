@@ -1,0 +1,37 @@
+datasets:
+   weathervar1:
+    root_path: ./dataset/weather/
+    data_path: weather
+    data_name : weather
+    target_num: 1
+    data: weathervar1
+    lradj: type4
+    features: MS
+    target: OT
+    embed: timeF
+    freq: 0
+    percent: 100
+   weathervar2:
+    root_path: ./dataset/weather/
+    data_path: weather
+    data_name : weather
+    target_num: 1
+    data: weathervar2
+    lradj: type4
+    features: MS
+    target: OT
+    embed: timeF
+    freq: 0
+    percent: 100
+   weather:
+    root_path: ./dataset/weather/
+    data_path: weather
+    data_name : weather
+    target_num: 1
+    data: weather
+    lradj: type4
+    features: MS
+    target: OT
+    embed: timeF
+    freq: 0
+    percent: 100
